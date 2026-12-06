@@ -1,12 +1,77 @@
-<h1 align="center">Hi 👋, I'm Handhika</h1>
-<h3 align="center">Information Systems student interested in Web Development and IoT</h3>
+<div align="center">
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/handhikaputra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="handhika putra wijaya kesuma" height="30" width="40" /></a>
-<a href="https://instagram.com/pujasuma._" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="pujasuma._" height="30" width="40" /></a>
-</p>
+  <!-- PROFILE HEADER -->
+  <img src="./assets/identity-card.svg" width="49%" alt="Handhika profile card" />
+  <img src="./assets/focus-panel.svg" width="49%" alt="Current focus areas" />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
-<img src="https://git-wrapped.com/api/github/wrapped-card?username=HandhikaPutra-099&theme=0" alt="My 2026 GitHub Wrapped" width="100%" />
+  <br /><br />
+
+  <!-- INTRO BANNER -->
+  <img src="./assets/collector-banner.svg" width="100%" alt="Building with purpose banner" />
+
+  <br /><br />
+
+  <!-- CONTRIBUTION ACTIVITY -->
+  <h2>CONTRIBUTION ACTIVITY</h2>
+  <img src="https://ghchart.rshah.org/16c7c2/HandhikaPutra-099" alt="Handhika's GitHub contribution graph" width="100%" />
+
+  <br /><br />
+
+  <!-- FEATURED PROJECTS -->
+  <h2>FEATURED PROJECTS</h2>
+
+  <a href="https://github.com/HandhikaPutra-099/SiMiTsu-Project_SIMB">
+    <img src="./assets/project-simitsu.svg" width="49%" alt="SiMiTsu project card" />
+  </a>
+  <a href="https://github.com/HandhikaPutra-099/DSS-Scholarship-Eligibility-System">
+    <img src="./assets/project-dss.svg" width="49%" alt="DSS Scholarship Eligibility System project card" />
+  </a>
+  <br />
+  <a href="https://github.com/HandhikaPutra-099/Task-List_IBM_BOB-Example_Project">
+    <img src="./assets/project-tasklist.svg" width="49%" alt="Task List project card" />
+  </a>
+  <a href="https://github.com/HandhikaPutra-099/DuetKu_Daily-Financial-Recording-System">
+    <img src="./assets/project-duetku.svg" width="49%" alt="DuetKu project card" />
+  </a>
+
+  <br /><br />
+
+  <!-- TECHNOLOGY TOOLKIT -->
+  <h2>TOOLKIT & TECHNOLOGIES</h2>
+  <img src="./assets/toolkit.svg" width="100%" alt="Technologies and tools" />
+
+  <br /><br />
+
+  <!-- GITHUB OVERVIEW -->
+  <h2>GITHUB OVERVIEW</h2>
+  <img src="https://github-readme-stats.vercel.app/api?username=HandhikaPutra-099&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" height="165" alt="GitHub profile statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HandhikaPutra-099&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used programming languages" />
+
+  <br /><br />
+
+  <img src="https://streak-stats.demolab.com?user=HandhikaPutra-099&theme=tokyonight&hide_border=true" width="80%" alt="GitHub contribution streak" />
+
+  <br /><br />
+
+  <!-- YEARLY WRAPPED -->
+  <h2>2026 GITHUB WRAPPED</h2>
+  <img src="https://git-wrapped.com/api/github/wrapped-card?username=HandhikaPutra-099&theme=0" alt="Handhika's 2026 GitHub Wrapped" width="100%" />
+
+  <br /><br />
+
+  <!-- CONNECT -->
+  <h2>LET'S CONNECT</h2>
+  <a href="https://linkedin.com/in/handhikaputra">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/pujasuma._">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://github.com/HandhikaPutra-099">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <br /><br />
+  <sub>Curiosity → Code → Impact</sub>
+
+</div>
