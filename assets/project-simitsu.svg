@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-labelledby="title desc">
+  <title id="title">SiMiTsu project</title><desc id="desc">Tsunami mitigation information system built with React, Vite and PostgreSQL.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102e3d"/><stop offset="1" stop-color="#14213b"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1de0cc"/><stop offset="1" stop-color="#428bff"/></linearGradient></defs>
+  <rect x="2" y="2" width="596" height="266" rx="22" fill="url(#bg)" stroke="#276577" stroke-width="2"/>
+  <circle cx="515" cy="75" r="54" fill="#1bdac7" opacity=".08"/><path d="M430 125Q458 103 486 125T542 125T598 125" fill="none" stroke="url(#sea)" stroke-width="4"/><path d="M430 145Q458 123 486 145T542 145T598 145" fill="none" stroke="url(#sea)" stroke-width="3" opacity=".55"/>
+  <rect x="28" y="26" width="105" height="24" rx="12" fill="#174653"/><text x="80" y="42" text-anchor="middle" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.5" fill="#7af2e1">01 / DISASTER TECH</text>
+  <text x="28" y="100" font-family="Arial" font-size="31" font-weight="800" fill="#f1fbff">SiMiTsu</text>
+  <text x="28" y="128" font-family="Arial" font-size="14" fill="#b7d2df">Tsunami Mitigation Information System</text>
+  <text x="28" y="164" font-family="Arial" font-size="12" fill="#91b2c3">Education · Interactive map · Simulation · BMKG data</text>
+  <g font-family="Arial" font-size="10" font-weight="700"><rect x="28" y="196" width="70" height="25" rx="12" fill="#173e4b"/><text x="63" y="212" text-anchor="middle" fill="#7cecdf">REACT</text><rect x="106" y="196" width="65" height="25" rx="12" fill="#173e4b"/><text x="138" y="212" text-anchor="middle" fill="#7cecdf">VITE</text><rect x="179" y="196" width="80" height="25" rx="12" fill="#173e4b"/><text x="219" y="212" text-anchor="middle" fill="#7cecdf">EXPRESS</text><rect x="267" y="196" width="110" height="25" rx="12" fill="#173e4b"/><text x="322" y="212" text-anchor="middle" fill="#7cecdf">POSTGRESQL</text></g>
+  <text x="570" y="245" text-anchor="end" font-family="Arial" font-size="10" letter-spacing="1.5" fill="#7199aa">VIEW REPOSITORY ↗</text>
+</svg>

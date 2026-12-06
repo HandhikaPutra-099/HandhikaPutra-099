@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-labelledby="title desc">
+  <title id="title">Task List personal task manager</title><desc id="desc">A progressive web app task manager with reminders and Supabase sync.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17312e"/><stop offset="1" stop-color="#13253a"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#91f2c6"/><stop offset="1" stop-color="#4db8d4"/></linearGradient></defs>
+  <rect x="2" y="2" width="596" height="266" rx="22" fill="url(#bg)" stroke="#2f6b60" stroke-width="2"/>
+  <g transform="translate(478 43)" stroke="url(#a)" stroke-width="3" fill="none" stroke-linecap="round"><rect x="0" y="0" width="84" height="92" rx="12"/><path d="M17 25L24 32L36 18M45 27H68M17 51L24 58L36 44M45 53H68M17 77H68"/></g>
+  <rect x="28" y="26" width="125" height="24" rx="12" fill="#1d4943"/><text x="90" y="42" text-anchor="middle" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.5" fill="#9af1cf">03 / PRODUCTIVITY</text>
+  <text x="28" y="100" font-family="Arial" font-size="30" font-weight="800" fill="#f1fff9">Task List</text>
+  <text x="28" y="129" font-family="Arial" font-size="15" fill="#bbdcd1">Personal Task Manager · PWA</text>
+  <text x="28" y="164" font-family="Arial" font-size="12" fill="#91b7ac">Tasks · Deadlines · Reminders · Offline support</text>
+  <g font-family="Arial" font-size="10" font-weight="700"><rect x="28" y="196" width="72" height="25" rx="12" fill="#1b4841"/><text x="64" y="212" text-anchor="middle" fill="#a3f1d3">HTML</text><rect x="108" y="196" width="72" height="25" rx="12" fill="#1b4841"/><text x="144" y="212" text-anchor="middle" fill="#a3f1d3">TAILWIND</text><rect x="188" y="196" width="80" height="25" rx="12" fill="#1b4841"/><text x="228" y="212" text-anchor="middle" fill="#a3f1d3">VANILLA JS</text><rect x="276" y="196" width="95" height="25" rx="12" fill="#1b4841"/><text x="323" y="212" text-anchor="middle" fill="#a3f1d3">SUPABASE</text></g>
+  <text x="570" y="245" text-anchor="end" font-family="Arial" font-size="10" letter-spacing="1.5" fill="#82ad9f">VIEW REPOSITORY ↗</text>
+</svg>

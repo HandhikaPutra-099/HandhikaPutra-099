@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-labelledby="title desc">
+  <title id="title">DuetKu personal finance application</title><desc id="desc">A personal finance recording web app with budgets, transactions and PWA support.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3a2a20"/><stop offset="1" stop-color="#20233a"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd18a"/><stop offset="1" stop-color="#ff8f9a"/></linearGradient></defs>
+  <rect x="2" y="2" width="596" height="266" rx="22" fill="url(#bg)" stroke="#75513b" stroke-width="2"/>
+  <g transform="translate(476 42)" fill="none" stroke="url(#a)" stroke-width="3" stroke-linecap="round"><rect x="0" y="0" width="90" height="82" rx="13"/><path d="M16 58L31 43L44 51L67 24"/><path d="M16 17H38M16 28H52" opacity=".5"/><circle cx="67" cy="24" r="5" fill="#ffb88c"/></g>
+  <rect x="28" y="26" width="120" height="24" rx="12" fill="#543b2e"/><text x="88" y="42" text-anchor="middle" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1.5" fill="#ffd19a">04 / FINTECH</text>
+  <text x="28" y="100" font-family="Arial" font-size="31" font-weight="800" fill="#fff8ef">DuetKu</text>
+  <text x="28" y="129" font-family="Arial" font-size="15" fill="#eed3bc">Daily Financial Recording System</text>
+  <text x="28" y="164" font-family="Arial" font-size="12" fill="#c7aa97">Transactions · Budgets · Reports · Offline-ready PWA</text>
+  <g font-family="Arial" font-size="10" font-weight="700"><rect x="28" y="196" width="85" height="25" rx="12" fill="#543b2e"/><text x="70" y="212" text-anchor="middle" fill="#ffd39c">NEXT.JS</text><rect x="121" y="196" width="72" height="25" rx="12" fill="#543b2e"/><text x="157" y="212" text-anchor="middle" fill="#ffd39c">REACT</text><rect x="201" y="196" width="96" height="25" rx="12" fill="#543b2e"/><text x="249" y="212" text-anchor="middle" fill="#ffd39c">SUPABASE</text><rect x="305" y="196" width="95" height="25" rx="12" fill="#543b2e"/><text x="352" y="212" text-anchor="middle" fill="#ffd39c">POSTGRESQL</text></g>
+  <text x="570" y="245" text-anchor="end" font-family="Arial" font-size="10" letter-spacing="1.5" fill="#c7a58b">VIEW REPOSITORY ↗</text>
+</svg>
