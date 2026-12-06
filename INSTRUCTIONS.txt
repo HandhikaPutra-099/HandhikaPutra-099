@@ -1,22 +1,26 @@
-PROFILE README INSTALLATION
+HANDHIKA GITHUB PROFILE README — VERSION 3
 
-1. Open your profile repository: HandhikaPutra-099/HandhikaPutra-099
-2. Upload/replace README.md at the repository ROOT.
-3. Upload the ENTIRE assets folder at the repository ROOT (not inside another folder).
-4. Commit changes.
+1. Upload README.md to the ROOT of the profile repository:
+   HandhikaPutra-099/HandhikaPutra-099
 
-Required structure:
-  README.md
-  assets/
-    animated-banner.gif
-    animated-focus.gif
-    identity-card.png
-    focus-panel.png
-    collector-banner.png
-    project-simitsu.png
-    project-dss.png
-    project-tasklist.png
-    project-duetku.png
-    toolkit.png
+2. Upload the entire assets/ folder to the ROOT of that same repository.
+   Do not upload only the PNG/GIF files; keep the profile-cards subfolder too.
 
-The two GIFs provide animation. The stats, streak, activity graph, and wrapped cards are loaded from external image services.
+3. Upload .github/workflows/profile-cards.yml while preserving this exact path:
+   .github/workflows/profile-cards.yml
+
+4. Commit the uploaded files. The workflow should start automatically after a push
+   that changes README.md or this workflow file.
+
+5. Open the repository's Actions tab and select "Generate GitHub Profile Cards".
+   If the workflow has not started, choose Run workflow.
+
+6. After the first successful run, the placeholder SVGs in assets/profile-cards/
+   will be replaced with live profile cards. The workflow refreshes them daily.
+
+If the workflow fails to push generated SVG files, open:
+Settings > Actions > General > Workflow permissions
+and allow read and write permissions for GITHUB_TOKEN. Then run the workflow again.
+
+The profile cards are generated as SVG files and stored in your own repository.
+This avoids relying on the public github-readme-stats and activity-graph image hosts.

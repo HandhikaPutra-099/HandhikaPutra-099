@@ -48,12 +48,41 @@
 ## GITHUB OVERVIEW
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HandhikaPutra-099&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" height="165" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HandhikaPutra-099&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used programming languages" />
-  <br /><br />
-  <img src="https://streak-stats.demolab.com?user=HandhikaPutra-099&theme=tokyonight&hide_border=true" width="80%" alt="GitHub contribution streak" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HandhikaPutra-099&bg_color=1a1b27&color=70e1d2&line=70e1d2&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+
+<!-- These SVG cards are generated and updated by GitHub Actions. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/overview.dark.svg" />
+  <img src="./assets/profile-cards/overview.light.svg" alt="GitHub profile overview statistics" width="100%" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/languages.dark.svg" />
+  <img src="./assets/profile-cards/languages.light.svg" alt="Most used programming languages" width="100%" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/contributions.dark.svg" />
+  <img src="./assets/profile-cards/contributions.light.svg" alt="GitHub contribution streak and calendar" width="100%" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/momentum.dark.svg" />
+  <img src="./assets/profile-cards/momentum.light.svg" alt="GitHub contribution activity over time" width="100%" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/lifetime.dark.svg" />
+  <img src="./assets/profile-cards/lifetime.light.svg" alt="GitHub contribution history" width="100%" />
+</picture>
+
 </div>
 
 ## 2026 GITHUB WRAPPED
