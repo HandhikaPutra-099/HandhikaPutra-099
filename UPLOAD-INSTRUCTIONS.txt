@@ -1,0 +1,22 @@
+PROFILE README INSTALLATION
+
+1. Open your profile repository: HandhikaPutra-099/HandhikaPutra-099
+2. Upload/replace README.md at the repository ROOT.
+3. Upload the ENTIRE assets folder at the repository ROOT (not inside another folder).
+4. Commit changes.
+
+Required structure:
+  README.md
+  assets/
+    animated-banner.gif
+    animated-focus.gif
+    identity-card.png
+    focus-panel.png
+    collector-banner.png
+    project-simitsu.png
+    project-dss.png
+    project-tasklist.png
+    project-duetku.png
+    toolkit.png
+
+The two GIFs provide animation. The stats, streak, activity graph, and wrapped cards are loaded from external image services.
